@@ -1,37 +1,51 @@
 # Contact Management System (Task 5)
 
-A menu-driven, file-based Contact Management System developed in C++.
+A menu-driven, file-based Contact Management System developed in C++, with a simple browser-based ContactHub demonstration website.
 
-## Features
+## C++ Features
 - Add a contact with name and phone number
 - View all saved contacts
 - Search for a contact by exact name
 - Delete a contact by exact name
 - Store contact records permanently in `contacts.txt`
 
-## Requirements
-- C++11 or later
-- A C++ compiler such as g++
+## Website Features
+- Add, search, and delete contacts
+- Responsive layout for desktop and mobile
+- Saves browser entries using `localStorage`
+- Starter contacts included for demonstration
 
-## Compile and Run
+## Project Files
+| File | Purpose |
+|---|---|
+| `main.cpp` | C++ console application |
+| `contacts.txt` | Sample contact records used by the C++ program |
+| `index.html` | Website structure |
+| `style.css` | Website design and responsive layout |
+| `script.js` | Website contact functionality |
+| `README.md` | Project documentation |
 
-### Windows (MinGW g++)
+## Run the C++ Program
+Compile with a C++11-or-later compiler:
+
 ```bash
-g++ -std=c++11 main.cpp -o contact_manager.exe
-.\contact_manager.exe
+g++ main.cpp -o contact
+./contact
 ```
 
-### Linux / macOS
+On Windows with MinGW:
+
 ```bash
-g++ -std=c++11 main.cpp -o contact_manager
-./contact_manager
+g++ main.cpp -o contact.exe
+contact.exe
 ```
 
-## Data Format
-Contacts are stored in `contacts.txt`, one per line:
+The program reads and writes `contacts.txt` in its current working directory.
 
-```text
-Name|PhoneNumber
-```
+## Run the Website
+Open `index.html` in a browser. For GitHub Pages, upload all six project files to the repository root and enable Pages from **Settings → Pages → Deploy from a branch → main → /(root)**.
 
-Keep `contacts.txt` in the same folder as the program when running it.
+> Note: GitHub Pages hosts the HTML/CSS/JavaScript website. It does not compile or run the C++ console program. The website stores contacts in the visitor's browser, separately from the C++ `contacts.txt` file.
+
+## Demo data
+The names Harsh, Nikhil, Shivansh, Shivam, Jayanshu, Nishant, and Vishu are starter examples. The listed phone numbers are dummy demonstration numbers, not verified personal contact details. Replace them with correct numbers before real use.

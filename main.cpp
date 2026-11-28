@@ -1,8 +1,8 @@
 #include <iostream>
 #include <fstream>
 #include <string>
-#include <cstdio>
 #include <limits>
+#include <cstdio>
 using namespace std;
 
 struct Contact {
@@ -24,7 +24,6 @@ void addContact() {
         cout << "Error opening contacts.txt!\n";
         return;
     }
-
     file << c.name << "|" << c.phone << '\n';
     cout << "Contact Added Successfully!\n";
 }
@@ -38,13 +37,11 @@ void viewContacts() {
     while (getline(file, line)) {
         size_t pos = line.find('|');
         if (pos == string::npos) continue;
-
         cout << "Name: " << line.substr(0, pos) << '\n';
         cout << "Phone: " << line.substr(pos + 1) << '\n';
-        cout << "----------------------\n";
+        cout << "------------------------\n";
         found = true;
     }
-
     if (!found) cout << "No contacts available.\n";
 }
 
@@ -66,7 +63,6 @@ void searchContact() {
             found = true;
         }
     }
-
     if (!found) cout << "Contact Not Found!\n";
 }
 
@@ -80,7 +76,6 @@ void deleteContact() {
 
     ifstream file("contacts.txt");
     ofstream temp("temp.txt");
-
     while (getline(file, line)) {
         size_t pos = line.find('|');
         if (pos != string::npos && line.substr(0, pos) == deleteName) {
@@ -89,7 +84,6 @@ void deleteContact() {
             temp << line << '\n';
         }
     }
-
     file.close();
     temp.close();
 
@@ -107,7 +101,6 @@ void deleteContact() {
 
 int main() {
     int choice;
-
     do {
         cout << "\n===== CONTACT MANAGEMENT SYSTEM =====\n";
         cout << "1. Add Contact\n";

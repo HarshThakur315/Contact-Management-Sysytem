@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ContactHub | Contact Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">✦</span> ContactHub</div>
+    <span class="tagline">Your contacts, neatly organized</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">CONTACT MANAGEMENT SYSTEM</p>
+        <h1>All your people.<br><span>One simple place.</span></h1>
+        <p class="hero-copy">Add, find, and manage your contacts with a clean, easy-to-use dashboard.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">☎</div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card"><span>Total contacts</span><strong id="totalCount">0</strong></div>
+      <div class="stat-card"><span>Quick search</span><strong>⌕</strong></div>
+      <div class="stat-card"><span>Storage</span><strong>Browser</strong></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><p class="eyebrow">DIRECTORY</p><h2>Your contacts</h2></div>
+        <input id="searchInput" class="search" type="search" placeholder="Search by name or number..." aria-label="Search contacts">
+      </div>
+
+      <form id="contactForm" class="add-form">
+        <input id="nameInput" type="text" placeholder="Contact name" required maxlength="60">
+        <input id="phoneInput" type="tel" placeholder="10-digit mobile number" required pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number">
+        <button type="submit">＋ Add contact</button>
+      </form>
+
+      <p id="message" class="message" role="status"></p>
+      <div id="contactList" class="contact-list"></div>
+      <p id="emptyState" class="empty-state">No contacts found. Add your first contact above.</p>
+    </section>
+    <footer>ContactHub · A student project built with HTML, CSS & JavaScript</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
